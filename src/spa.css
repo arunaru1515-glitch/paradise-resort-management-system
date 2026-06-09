@@ -1,0 +1,255 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.spa-container{
+  min-height:100vh;
+
+  background:
+  linear-gradient(
+    rgba(8,15,35,.92),
+    rgba(15,23,42,.95)
+  );
+
+  color:white;
+}
+
+/* HERO SECTION */
+
+.spa-hero{
+  position:relative;
+  height:320px;
+  overflow:hidden;
+}
+
+.spa-hero img{
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+
+  filter:brightness(.45);
+}
+
+.spa-overlay{
+  position:absolute;
+
+  top:50%;
+  left:50%;
+
+  transform:translate(-50%,-50%);
+
+  text-align:center;
+
+  width:90%;
+}
+
+.spa-overlay h1{
+  font-size:52px;
+
+  font-weight:800;
+
+  color:#ffffff;
+
+  margin-bottom:12px;
+
+  text-shadow:
+  0 4px 20px rgba(0,0,0,.5);
+}
+
+.spa-overlay p{
+  font-size:17px;
+
+  color:#e2e8f0;
+
+  max-width:650px;
+
+  margin:auto;
+
+  line-height:1.7;
+}
+
+/* CONTENT */
+
+.spa-content{
+  max-width:1100px;
+
+  margin:auto;
+
+  padding:60px 20px;
+}
+
+.spa-content h2{
+  text-align:center;
+
+  font-size:34px;
+
+  color:#d4af37;
+
+  margin-bottom:30px;
+}
+
+/* TREATMENT CARDS */
+
+.spa-cards{
+  display:grid;
+
+  grid-template-columns:
+  repeat(3,1fr);
+
+  gap:20px;
+
+  margin-bottom:40px;
+}
+
+.spa-card{
+  background:
+  rgba(7, 7, 7, 0.596);
+
+  backdrop-filter:blur(12px);
+
+  border:
+  1px solid rgba(255,255,255,.08);
+
+  border-radius:18px;
+
+  padding:22px;
+
+  text-align:center;
+
+  transition:.3s ease;
+
+  box-shadow:
+  0 8px 20px rgba(0,0,0,.25);
+}
+
+.spa-card:hover{
+  transform:translateY(-6px);
+
+  box-shadow:
+  0 15px 30px rgba(0,0,0,.35);
+}
+
+.spa-card h3{
+  color:white;
+
+  font-size:22px;
+
+  margin-bottom:10px;
+}
+
+.spa-card p{
+  color:#cbd5e1;
+
+  font-size:15px;
+
+  line-height:1.6;
+
+  margin-bottom:12px;
+}
+
+.spa-card span{
+  color:#d4af37;
+
+  font-size:24px;
+
+  font-weight:700;
+}
+
+/* BENEFITS */
+
+.benefits{
+  background:
+  rgba(0, 0, 0, 0.575);
+
+  border:
+  1px solid rgba(255,255,255,.08);
+
+  border-radius:18px;
+
+  padding:25px;
+
+  margin-bottom:35px;
+}
+
+.benefits h2{
+  margin-bottom:20px;
+}
+
+.benefits ul{
+  list-style:none;
+}
+
+.benefits li{
+  padding:10px 0;
+
+  font-size:16px;
+
+  color:#f1f5f9;
+}
+
+/* BUTTON */
+
+.spa-btn{
+  display:block;
+
+  margin:0 auto;
+
+  border:none;
+
+  padding:14px 32px;
+
+  border-radius:30px;
+
+  background:#fac20a;
+
+  color:#111827;
+
+  font-size:16px;
+
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:.3s ease;
+}
+
+.spa-btn:hover{
+  background:#fbff02;
+
+  transform:translateY(-2px);
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+  .spa-cards{
+    grid-template-columns:1fr;
+  }
+
+  .spa-overlay h1{
+    font-size:40px;
+  }
+}
+
+@media(max-width:768px){
+
+  .spa-hero{
+    height:260px;
+  }
+
+  .spa-overlay h1{
+    font-size:34px;
+  }
+
+  .spa-overlay p{
+    font-size:15px;
+  }
+
+  .spa-content h2{
+    font-size:28px;
+  }
+}

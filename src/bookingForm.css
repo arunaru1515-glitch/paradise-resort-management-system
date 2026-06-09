@@ -1,0 +1,259 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.booking-form-container{
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  padding:40px 20px;
+
+  background:
+  linear-gradient(
+    rgba(5,10,25,.80),
+    rgba(15,23,42,.90)
+  ),
+  url("./assets/deluxe4.jpg");
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+
+.booking-card{
+  width:100%;
+  max-width:780px;
+
+  position:relative;
+
+  background:
+  linear-gradient(
+    135deg,
+    rgba(255,255,255,.12),
+    rgba(255,255,255,.04)
+  );
+
+  backdrop-filter:blur(25px);
+  -webkit-backdrop-filter:blur(25px);
+
+  border-radius:30px;
+
+  padding:30px;
+
+  overflow:hidden;
+
+  border:1px solid rgba(255,255,255,.15);
+}
+
+.booking-card::before{
+  content:"";
+
+  position:absolute;
+
+  top:-120px;
+  left:-120px;
+
+  width:260px;
+  height:260px;
+
+  border-radius:50%;
+
+  background:
+  radial-gradient(
+    rgba(255,255,255,.18),
+    transparent
+  );
+}
+
+.booking-card::after{
+  content:"";
+
+  position:absolute;
+
+  bottom:-100px;
+  right:-100px;
+
+  width:220px;
+  height:220px;
+
+  border-radius:50%;
+
+  background:
+  radial-gradient(
+    rgba(255,215,0,.10),
+    transparent
+  );
+}
+
+.booking-card h1{
+  text-align:center;
+
+  width:100%;
+
+  display:block;
+
+  margin:0 auto 15px;
+
+  background:linear-gradient(
+    90deg,
+    rgb(56,189,248),
+    rgb(168,85,247),
+    rgb(236,72,153)
+  );
+
+  background-clip:text;
+  -webkit-background-clip:text;
+
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+
+  font-size:42px;
+  font-weight:800;
+}
+
+.booking-card h1::after{
+  content:"";
+
+  display:block;
+
+  width:80px;
+  height:3px;
+
+  margin:12px auto 0;
+
+  background:#ffd700;
+
+  border-radius:20px;
+}
+
+.booking-subtitle{  
+  text-align:center;
+
+  color:#f7f7f7;
+
+  font-size:17px;
+
+  margin-bottom:10px;
+  margin-top: 10px;
+
+  position:relative;
+  z-index:2;
+}
+
+.booking-card form{
+  display:flex;
+  flex-direction:column;
+
+  gap:14px;
+
+  position:relative;
+  z-index:2;
+}
+
+.booking-card label{
+  color:rgb(255, 255, 255);
+
+  font-weight:600;
+
+  font-size:15px;
+}
+
+.booking-card input,
+.booking-card select{
+  width:100%;
+
+  padding:15px;
+
+  border:2px solid transparent;
+
+  border-radius:14px;
+
+  background:
+  rgba(255,255,255,.95);
+
+  font-size:15px;
+
+  transition:.3s ease;
+}
+
+.booking-card input:focus,
+.booking-card select:focus{
+  outline:none;
+
+  border-color:#f7d205;
+}
+
+.booking-row{
+  display:grid;
+
+  grid-template-columns:1fr 1fr;
+
+  gap:15px;
+}
+
+.amenities{
+  margin-top:10px;
+
+  padding:22px;
+
+  border-radius:18px;
+
+  background:
+  rgba(255,255,255,.06);
+
+  border:
+  1px solid rgba(255,255,255,.08);
+
+  color:white;
+}
+
+.amenities h3{
+  color:#ffd700;
+
+  margin-bottom:12px;
+
+  font-size:22px;
+}
+
+.amenities p{
+  margin-bottom:10px;
+
+  color:#e5e7eb;
+}
+
+.booking-card button{
+  width:40%;
+
+  display:block;
+
+  margin:20px auto 0;
+
+  padding:14px 20px;
+
+  border:none;
+
+  border-radius:35px;
+
+  background:#fac003;
+
+  color:#111;
+
+  font-size:16px;
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:0.3s ease;
+}
+
+.booking-card button:hover{
+  background:hsl(56, 100%, 50%);
+
+  transform:translateY(-2px);
+}
