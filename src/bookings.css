@@ -259,28 +259,87 @@ tbody tr:hover{
   color:white;
 }
 
+
+
 /* MOBILE */
 
-@media(max-width:768px){
+@media (max-width: 768px) {
 
-  .dashboard-cards{
-    grid-template-columns:1fr;
+  .bookings-container {
+    padding: 20px 10px;
   }
 
-  .filter-section{
-    flex-direction:column;
+  .bookings-container h1 {
+    font-size: 24px;
+    line-height: 1.2;
+    text-align: center;
+    word-break: break-word;
+    margin-bottom: 20px;
   }
 
-  table{
-    display:block;
-    overflow-x:auto;
+  .bookings-container h1::after {
+    width: 70px;
+    margin-top: 8px;
   }
 
-  .bookings-container h1{
-    font-size:34px;
+  .dashboard-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
   }
 
-  .card p{
-    font-size:38px;
+  .card {
+    width: 50%;
+    max-width: 240px;
+    min-height: 90px;
+    padding: 15px;
+    margin: 0 auto;
+    border-radius: 18px;
+  }
+
+  .card h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+  }
+
+  .card p {
+    font-size: 24px;
+  }
+
+  .filter-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .filter-section input,
+  .filter-section select {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .clear-btn {
+    width: 100%;
+    padding: 12px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    font-size: 13px;
+  }
+
+  thead th,
+  tbody td {
+    padding: 8px;
+  }
+
+  .delete-btn {
+    padding: 6px 10px;
+    font-size: 12px;
   }
 }

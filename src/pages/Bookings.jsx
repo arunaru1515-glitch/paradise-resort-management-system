@@ -4,8 +4,7 @@ import "../bookings.css";
 function Bookings() {
   const [bookings, setBookings] = useState([]);
   const [search, setSearch] = useState("");
-  const [roomFilter, setRoomFilter] =
-    useState("All");
+  const [roomFilter, setRoomFilter] = useState("All");
 
   useEffect(() => {
     const data =
@@ -75,9 +74,7 @@ function Bookings() {
 
         <div className="card">
           <h3>Total Revenue</h3>
-          <p>
-            ₹{totalRevenue.toLocaleString()}
-          </p>
+          <p>₹{totalRevenue.toLocaleString()}</p>
         </div>
 
         <div className="card">
@@ -133,70 +130,68 @@ function Bookings() {
         </button>
       )}
 
-      <table border="1">
+      <div className="table-wrapper">
 
-        <thead>
-          <tr>
-            <th>Name</th>
-            <th>Room</th>
-            <th>Price</th>
-            <th>Guests</th>
-            <th>Check In</th>
-            <th>Check Out</th>
-            <th>Action</th>
-          </tr>
-        </thead>
+        <table border="1">
 
-        <tbody>
-
-          {filteredBookings.length === 0 ? (
+          <thead>
             <tr>
-              <td colSpan="7">
-                No Bookings Found
-              </td>
+              <th>Name</th>
+              <th>Room</th>
+              <th>Price</th>
+              <th>Guests</th>
+              <th>Check In</th>
+              <th>Check Out</th>
+              <th>Action</th>
             </tr>
-          ) : (
-            filteredBookings.map(
-              (booking, index) => (
-                <tr key={index}>
+          </thead>
 
-                  <td>{booking.name}</td>
+          <tbody>
 
-                  <td>{booking.room}</td>
+            {filteredBookings.length === 0 ? (
+              <tr>
+                <td colSpan="7">
+                  No Bookings Found
+                </td>
+              </tr>
+            ) : (
+              filteredBookings.map(
+                (booking, index) => (
+                  <tr key={index}>
 
-                  <td>{booking.price}</td>
+                    <td>{booking.name}</td>
 
-                  <td>
-                    {booking.members}
-                  </td>
+                    <td>{booking.room}</td>
 
-                  <td>
-                    {booking.checkIn}
-                  </td>
+                    <td>{booking.price}</td>
 
-                  <td>
-                    {booking.checkOut}
-                  </td>
+                    <td>{booking.members}</td>
 
-                  <td>
-                    <button
-                      className="delete-btn"
-                      onClick={() =>
-                        deleteBooking(index)
-                      }
-                    >
-                      Delete
-                    </button>
-                  </td>
+                    <td>{booking.checkIn}</td>
 
-                </tr>
+                    <td>{booking.checkOut}</td>
+
+                    <td>
+                      <button
+                        className="delete-btn"
+                        onClick={() =>
+                          deleteBooking(index)
+                        }
+                      >
+                        Delete
+                      </button>
+                    </td>
+
+                  </tr>
+                )
               )
-            )
-          )}
+            )}
 
-        </tbody>
+          </tbody>
 
-      </table>
+        </table>
+
+      </div>
 
     </div>
   );

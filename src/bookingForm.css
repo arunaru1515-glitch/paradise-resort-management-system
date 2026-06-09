@@ -257,3 +257,33 @@
 
   transform:translateY(-2px);
 }
+
+@media (max-width:768px){
+
+  .submit-btn,
+  .booking-btn,
+  button[type="submit"]{
+
+    width:100%;
+    max-width:220px;
+
+    padding:14px 20px;
+
+    font-size:16px;
+    font-weight:700;
+
+    border-radius:30px;
+
+    display:block;
+    margin:20px auto 0;
+
+    background:linear-gradient(
+      135deg,
+      #ffd700,
+      #ffb700
+    );
+
+    color:#111;
+  }
+
+}

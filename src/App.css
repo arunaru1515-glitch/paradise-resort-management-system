@@ -74,5 +74,91 @@
 
 .nav-btn:hover {
   transform: scale(1.05);
-  background: #fbff00;
+  background: #ffd700;
+}
+
+/* FOOTER */
+
+.footer {
+  background: #000;
+  color: #fff;
+  padding: 15px 20px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.developer {
+  color: gold;
+  font-weight: 600;
+}
+
+/* MOBILE MENU */
+
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  color: gold;
+  cursor: pointer;
+}
+
+.mobile-btn {
+  display: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    padding: 15px;
+    justify-content: space-between;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .desktop-btn {
+    display: none;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.97);
+    padding: 20px 0;
+    text-align: center;
+    gap: 18px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+  }
+
+  .mobile-btn {
+    display: inline-block;
+    margin-top: 10px;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 5px;
+  }
 }
