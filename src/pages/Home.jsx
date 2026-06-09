@@ -1,4 +1,4 @@
-import hero from "../assets/luxury-resort.jpg";
+import hero from "../assets/Luxury-resort.jpg";
 import "../home.css";
 import { Link } from "react-router-dom";
 
